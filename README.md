@@ -1,16 +1,61 @@
-# React + Vite
+# 🦝 Ivana la Mapache Feliz 🦝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una hermosa aplicación interactiva featuring a adorable raccoon named Ivana! Ayuda a Ivana a mantenerse feliz realizando diversas actividades en el bosque.
 
-Currently, two official plugins are available:
+## 🌟 Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Estado emocional dinámico**: Ivana cambia de expresión según su nivel de felicidad
+- **Sistema de recursos**: Recoge y consume bayas para mantener a Ivana feliz
+- **Actividades interactivas**: 
+  - 🍓 Comer bayas
+  - 💧 Lavarse las manitas (¡a los mapaches les encanta!)
+  - 🎾 Jugar con pelotas
+  - 😴 Tomar siestas reparadoras
+  - 🔍 Buscar bayas en el bosque
+- **Historial de actividades**: Seguimiento de las últimas acciones de Ivana
+- **Diseño responsive**: Funciona perfectamente en móviles y escritorio
 
-## React Compiler
+## 🎮 Cómo jugar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Mantén a Ivana feliz**: Realiza diferentes actividades para aumentar su felicidad
+2. **Gestiona las bayas**: Algunas actividades consumen bayas, otras te ayudan a encontrar más
+3. **Observa sus emociones**: Ivana cambiará de expresión según su nivel de felicidad
+4. **Diviértete**: Explora todas las actividades y descubre cuál hace más feliz a Ivana
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19**: La última versión de React con hooks modernos
+- **Vite**: Build tool ultrarrápido para desarrollo
+- **CSS3**: Estilos modernos con gradientes y animaciones
+- **JavaScript ES6+**: Código moderno y limpio
+
+## 🚀 Empezar
+
+```bash
+# Instalar dependencias
+npm install
+
+# Iniciar servidor de desarrollo
+npm run dev
+
+# Construir para producción
+npm run build
+```
+
+## 🎨 Diseño
+
+La aplicación features:
+- Gradientes hermosos y colores vibrantes
+- Animaciones suaves y micro-interacciones
+- Diseño responsive con CSS Grid y Flexbox
+- Interfaz intuitiva y amigable
+
+## 🦝 Sobre Ivana
+
+Ivana es una mapache curiosa y juguetona que vive en el bosque mágico. Le encanta:
+- Lavarse las manitas en arroyos cristalinos
+- Buscar bayas dulces y jugosas
+- Jugar con hojas y pelotas
+- Tomar siestas bajo los árboles
+
+¡Ayuda a Ivana a ser la mapache más feliz del bosque! 🌳✨
